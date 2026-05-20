@@ -1,0 +1,15 @@
+a=["rose","lotus","sunflower"]
+b=["rose","lotus","sunflower"]
+
+print ("list a: ",a)
+print("list b:",b)
+c=a
+
+print("a is c",a is c)
+
+print("b is c",b is c)
+
+print("c is not a", c is not a)
+
+print("b  is not a", b is not a)
+

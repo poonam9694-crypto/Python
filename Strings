@@ -1,0 +1,8 @@
+s1="poonma"
+s2="awasthi"
+
+concat=s1+s2
+repeat=concat*3
+
+print(concat)
+print(repeat)

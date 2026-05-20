@@ -1,0 +1,20 @@
+a=5.6
+b=8.9
+c=int(input("Enetr value 1"))
+d=int(input("enter value 2"))
+# Addition
+print("sum is:",a+b)
+# Subtraction
+print("subtraction is:",a-b)
+# multiply
+print("multiple of values:",a*b)
+#devision
+print("division of values",a/b)
+#remainder
+print("Remainder is:",a%b)
+# Exponent
+print("exponent of value",c**d)
+
+# Floor division
+print("Floor division of values",c//d)
+
